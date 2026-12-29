@@ -1,0 +1,103 @@
+{
+  "checked": "2026-12-29",
+  "git": {
+    "vc": {
+      "repo": "metowolf/vCards",
+      "source": "https://github.com/metowolf/vCards/tree/3758571e9502fd7148a73eb3e67ad1afe4c191ea/data",
+      "download": "https://codeload.github.com/metowolf/vCards/tar.gz/3758571e9502fd7148a73eb3e67ad1afe4c191ea",
+      "rev": "3758571e9502fd7148a73eb3e67ad1afe4c191ea",
+      "commit": "https://github.com/metowolf/vCards/commit/3758571e9502fd7148a73eb3e67ad1afe4c191ea",
+      "file_commit_utc": "2026-12-28T23:14:09Z",
+      "sha256": "94347b3965334ba1cec7f567a89bd7c01e25f61805bdef776725db1529d9f82d"
+    },
+    "yp": {
+      "repo": "Xizicl/YellowPages",
+      "source": "https://github.com/Xizicl/YellowPages/blob/affd549edc5793cd40b8ac8d75c35ca0859606e8/server/data/yellowpages_server.sqlite",
+      "download": "https://raw.githubusercontent.com/Xizicl/YellowPages/affd549edc5793cd40b8ac8d75c35ca0859606e8/server/data/yellowpages_server.sqlite",
+      "rev": "affd549edc5793cd40b8ac8d75c35ca0859606e8",
+      "commit": "https://github.com/Xizicl/YellowPages/commit/affd549edc5793cd40b8ac8d75c35ca0859606e8",
+      "file_commit_utc": "2026-10-15T02:27:14Z",
+      "sha256": "c8a6d2e51d1a48d68a8e89068be913463e525e78660b65488472a33ee2c9cb09"
+    },
+    "common": {
+      "repo": "xdtianyu/PhoneNumber",
+      "source": "https://github.com/xdtianyu/PhoneNumber/blob/11c2edd3c20d6500ad3073c85a6c2ea14e6489fd/phone-number/src/main/res/raw/common.db",
+      "download": "https://raw.githubusercontent.com/xdtianyu/PhoneNumber/11c2edd3c20d6500ad3073c85a6c2ea14e6489fd/phone-number/src/main/res/raw/common.db",
+      "rev": "11c2edd3c20d6500ad3073c85a6c2ea14e6489fd",
+      "commit": "https://github.com/xdtianyu/PhoneNumber/commit/13fad6c3e55c6a34ab0f657fe6cc64103fab2741",
+      "file_commit_utc": "2016-05-25T13:58:50Z",
+      "sha256": "f39f12e327a4fde7a2b8e6815cac970ca454f3c4c63148c2c2295369c339d688"
+    },
+    "marked": {
+      "repo": "xdtianyu/PhoneNumber",
+      "source": "https://github.com/xdtianyu/PhoneNumber/blob/11c2edd3c20d6500ad3073c85a6c2ea14e6489fd/phone-number/src/main/res/raw/marked.db",
+      "download": "https://raw.githubusercontent.com/xdtianyu/PhoneNumber/11c2edd3c20d6500ad3073c85a6c2ea14e6489fd/phone-number/src/main/res/raw/marked.db",
+      "rev": "11c2edd3c20d6500ad3073c85a6c2ea14e6489fd",
+      "commit": "https://github.com/xdtianyu/PhoneNumber/commit/b2b196659a410b2d3ce13d442e85f9fa816503eb",
+      "file_commit_utc": "2016-03-11T13:10:42Z",
+      "sha256": "9855d317f884c82a12ec89bcd38660b7bae19da9e47c0df6147f0eea6483bc3e"
+    },
+    "ban": {
+      "repo": "vlongen/BanHarassment",
+      "source": "https://github.com/vlongen/BanHarassment/blob/ffa4c3ce9a3028c8db3769528899dd14e95d9d2e/dataset/phone-json.json",
+      "download": "https://raw.githubusercontent.com/vlongen/BanHarassment/ffa4c3ce9a3028c8db3769528899dd14e95d9d2e/dataset/phone-json.json",
+      "rev": "ffa4c3ce9a3028c8db3769528899dd14e95d9d2e",
+      "commit": "https://github.com/vlongen/BanHarassment/commit/8c6f142d56bf4bf22d2118164fbb61b68f8f677f",
+      "file_commit_utc": "2023-05-27T06:35:48Z",
+      "sha256": "b607470ca70374d5782bb1f3baedc02cb54cbef04ffa9d80969e90254a40ad68"
+    },
+    "lsan": {
+      "repo": "LSAN-HK17745/lsan-callguard-db",
+      "source": "https://github.com/LSAN-HK17745/lsan-callguard-db/blob/3d8c6f65f86422ef0e74c7f8c984a9622d0ab29e/reports.csv",
+      "download": "https://raw.githubusercontent.com/LSAN-HK17745/lsan-callguard-db/3d8c6f65f86422ef0e74c7f8c984a9622d0ab29e/reports.csv",
+      "rev": "3d8c6f65f86422ef0e74c7f8c984a9622d0ab29e",
+      "commit": "https://github.com/LSAN-HK17745/lsan-callguard-db/commit/3d8c6f65f86422ef0e74c7f8c984a9622d0ab29e",
+      "file_commit_utc": "2026-10-26T07:31:38Z",
+      "sha256": "4a7701618a071a5f0496e223c0ecbfd6d02b1d26c2172de6ef43ab51455e8385"
+    }
+  },
+  "banks": {
+    "citi": {
+      "source": "https://creditcard.ecitic.com/lianxiwomen.shtml",
+      "name": "中信信用卡营销专线",
+      "date": "官网常设页",
+      "rows": 64,
+      "table_sha256": "3a0db5df8a71b56cdb47df659e019894908af54a1b89bfea30d6505d8d546385"
+    },
+    "psbc": {
+      "source": "https://www.psbc.com/cn/grfw/xyk/xxplzq/xxplzqywgg/202510/t20251010_368692.html",
+      "name": "邮储信用卡分期营销",
+      "date": "2025-10-10",
+      "rows": 14,
+      "table_sha256": "273762244ce596f75a91105ed40f562a8ef3cebe714ed462c6be8fcde5e5a911"
+    },
+    "abcut": {
+      "source": "https://www.abchina.com/cn/branch/szx/fwgg/202509/t20250918_2481535.htm",
+      "name": "农行深圳分期相关业务",
+      "date": "2025-09-18",
+      "rows": 200,
+      "table_sha256": "e479130b53e2321cbd5d1de03a3e72a85524224498069c2c21184b1d9ef140d0"
+    },
+    "banksout3": {
+      "source": "https://www.abchina.com/cn/branch/ah/fwgg/202605/t20260529_2606122.htm",
+      "name": "农行安徽新增营销",
+      "date": "2026-05-29",
+      "rows": 215,
+      "table_sha256": "36c828929ad29f533d848c67951b21f490a32bc307f2a96eb87ed3a8b8961c41"
+    },
+    "ah3": {
+      "source": "https://www.abchina.com/cn/branch/ah/fwgg/202606/t20260611_2612286.htm",
+      "name": "农行安徽分期营销",
+      "date": "2026-06-11",
+      "rows": 757,
+      "table_sha256": "7be3449b1887c16baba2ae9f9cd7552b1b49e18fd35bab7e3f3fd43af81d08c0"
+    },
+    "ah2": {
+      "source": "https://www.abchina.com/cn/branch/ah/fwgg/202606/t20260625_2618436.htm",
+      "name": "农行安徽新增营销",
+      "date": "2026-06-25",
+      "rows": 460,
+      "table_sha256": "64a50004ee4c678dbb1c8bc23908696d19cf0293dab8d5dd78fc064ce30a2f0d"
+    }
+  }
+}

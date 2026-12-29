@@ -1,0 +1,92 @@
+name: QuietSMS
+options:
+  deploymentTarget:
+    iOS: "17.0"
+  developmentLanguage: zh-Hans
+  createIntermediateGroups: true
+  groupSortPosition: top
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    CURRENT_PROJECT_VERSION: 41
+    MARKETING_VERSION: 0.4.1
+    TARGETED_DEVICE_FAMILY: "1"
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    SUPPORTS_MACCATALYST: NO
+    GENERATE_INFOPLIST_FILE: NO
+    SWIFT_EMIT_LOC_STRINGS: NO
+targets:
+  QuietSMS:
+    type: application
+    platform: iOS
+    sources: [App, Shared, Assets, PhoneCore]
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: "1"
+        PRODUCT_BUNDLE_IDENTIFIER: com.longfeihao.quietsms
+        CODE_SIGN_ENTITLEMENTS: Config/Host.entitlements
+        INFOPLIST_FILE: Config/App.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    dependencies:
+      - target: QuietFilter
+        embed: true
+      - target: QuietCalls
+        embed: true
+  QuietCalls:
+    type: app-extension
+    platform: iOS
+    sources: [CallDirectory, PhoneCore, Assets/PhoneSeed.json]
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: "1"
+        PRODUCT_BUNDLE_IDENTIFIER: com.longfeihao.quietsms.Calls
+        INFOPLIST_FILE: Config/Calls.plist
+        CODE_SIGN_ENTITLEMENTS: Config/Calls.entitlements
+        APPLICATION_EXTENSION_API_ONLY: YES
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) PHONE_ONLY"
+        SKIP_INSTALL: YES
+  QuietFilter:
+    type: app-extension
+    platform: iOS
+    sources: [Filter, Shared, Assets/Classifier.json]
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: "1"
+        PRODUCT_BUNDLE_IDENTIFIER: com.longfeihao.quietsms.Filter
+        INFOPLIST_FILE: Config/Filter.plist
+        CODE_SIGN_ENTITLEMENTS: Config/Shared.entitlements
+        APPLICATION_EXTENSION_API_ONLY: YES
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) FILTER_ONLY"
+        SKIP_INSTALL: YES
+  QuietFilterTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [Filter, FilterTests]
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: "1"
+        PRODUCT_BUNDLE_IDENTIFIER: com.longfeihao.quietsms.filtertests
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) VERIFY_FILTER"
+    dependencies:
+      - target: QuietSMS
+  QuietUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: "1"
+        PRODUCT_BUNDLE_IDENTIFIER: com.longfeihao.quietsms.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: QuietSMS
+    dependencies:
+      - target: QuietSMS
+schemes:
+  QuietSMS:
+    build:
+      targets:
+        QuietSMS: all
+    test:
+      targets: [QuietFilterTests, QuietUITests]

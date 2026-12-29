@@ -1,0 +1,209 @@
+{
+  "bank_table_digests": {
+    "abcut": "e479130b53e2321cbd5d1de03a3e72a85524224498069c2c21184b1d9ef140d0",
+    "ah2": "64a50004ee4c678dbb1c8bc23908696d19cf0293dab8d5dd78fc064ce30a2f0d",
+    "ah3": "7be3449b1887c16baba2ae9f9cd7552b1b49e18fd35bab7e3f3fd43af81d08c0",
+    "banksout3": "36c828929ad29f533d848c67951b21f490a32bc307f2a96eb87ed3a8b8961c41",
+    "citi": "3a0db5df8a71b56cdb47df659e019894908af54a1b89bfea30d6505d8d546385",
+    "psbc": "273762244ce596f75a91105ed40f562a8ef3cebe714ed462c6be8fcde5e5a911"
+  },
+  "common": {
+    "candidates": 2067,
+    "rows": 2067
+  },
+  "lsan": {
+    "examples": 2,
+    "rows": 2
+  },
+  "marked": {
+    "candidate_keys": 25383,
+    "delivery_rows": 391,
+    "rows": 25547,
+    "types": {
+      "1": 18099,
+      "2": 4642,
+      "3": 344,
+      "4": 1298,
+      "5": 588,
+      "6": 265,
+      "7": 154,
+      "8": 63,
+      "9": 31,
+      "10": 63
+    },
+    "unique_raw": 25547,
+    "vc_overlap": 3
+  },
+  "outbound_announcements": {
+    "abcut": {
+      "YellowPages": 0,
+      "any_of_four": 0,
+      "common": 0,
+      "length_aware": 200,
+      "marked": 0,
+      "prefix_only": 200,
+      "total": 200,
+      "vCards": 0
+    },
+    "ah2": {
+      "YellowPages": 0,
+      "any_of_four": 0,
+      "common": 0,
+      "length_aware": 460,
+      "marked": 0,
+      "prefix_only": 460,
+      "total": 460,
+      "vCards": 0
+    },
+    "ah3": {
+      "YellowPages": 0,
+      "any_of_four": 0,
+      "common": 0,
+      "length_aware": 757,
+      "marked": 0,
+      "prefix_only": 757,
+      "total": 757,
+      "vCards": 0
+    },
+    "banksout3": {
+      "YellowPages": 0,
+      "any_of_four": 0,
+      "common": 0,
+      "length_aware": 215,
+      "marked": 0,
+      "prefix_only": 215,
+      "total": 215,
+      "vCards": 0
+    },
+    "citi": {
+      "YellowPages": 23,
+      "any_of_four": 24,
+      "common": 1,
+      "length_aware": 62,
+      "marked": 1,
+      "prefix_only": 64,
+      "total": 64,
+      "vCards": 23
+    },
+    "psbc": {
+      "YellowPages": 0,
+      "any_of_four": 0,
+      "common": 0,
+      "length_aware": 12,
+      "marked": 0,
+      "prefix_only": 12,
+      "total": 12,
+      "vCards": 0
+    }
+  },
+  "outbound_explicit_marketing": {
+    "YellowPages": 23,
+    "any_of_four": 24,
+    "common": 1,
+    "length_aware": 1271,
+    "marked": 1,
+    "prefix_only": 1273,
+    "total": 1273,
+    "vCards": 23
+  },
+  "outbound_overlaps": {
+    "ah2 & ah3": 20,
+    "ah3 & banksout3": 215
+  },
+  "outbound_total": {
+    "YellowPages": 23,
+    "any_of_four": 24,
+    "common": 1,
+    "length_aware": 1471,
+    "marked": 1,
+    "prefix_only": 1473,
+    "total": 1473,
+    "vCards": 23
+  },
+  "prefix": {
+    "ban": 69,
+    "rules": 98,
+    "unique": 68
+  },
+  "service_groups": {
+    "公共服务": {
+      "YellowPages": 4,
+      "any_of_four": 6,
+      "common": 5,
+      "length_aware": 0,
+      "marked": 0,
+      "prefix_only": 0,
+      "total": 6,
+      "vCards": 5
+    },
+    "寄递": {
+      "YellowPages": 14,
+      "any_of_four": 17,
+      "common": 11,
+      "length_aware": 3,
+      "marked": 0,
+      "prefix_only": 17,
+      "total": 19,
+      "vCards": 15
+    },
+    "运营商": {
+      "YellowPages": 3,
+      "any_of_four": 3,
+      "common": 3,
+      "length_aware": 0,
+      "marked": 0,
+      "prefix_only": 0,
+      "total": 3,
+      "vCards": 3
+    },
+    "银行": {
+      "YellowPages": 10,
+      "any_of_four": 10,
+      "common": 10,
+      "length_aware": 0,
+      "marked": 0,
+      "prefix_only": 10,
+      "total": 10,
+      "vCards": 10
+    }
+  },
+  "service_panel": {
+    "YellowPages": 31,
+    "any_of_four": 36,
+    "common": 29,
+    "length_aware": 3,
+    "marked": 0,
+    "prefix_only": 27,
+    "total": 38,
+    "vCards": 33
+  },
+  "snapshot_date": "2026-12-29",
+  "vc": {
+    "candidates": 569,
+    "cards": 344,
+    "no_phone": 9,
+    "non_mainland_plus": 32,
+    "phone_fields": 618,
+    "prefix106": 16
+  },
+  "vc_citi_labels": {
+    "信用卡客服热线": 22,
+    "信用卡电话营销服务专线": 1
+  },
+  "yp": {
+    "active": 563,
+    "candidates": 520,
+    "categories": {
+      "delivery": 45,
+      "enterprise": 438,
+      "harassment": 1,
+      "marketing": 3,
+      "official": 72,
+      "real_estate": 4
+    },
+    "starts86": 531,
+    "trunk0": 73,
+    "vc_normalized_overlap": 517,
+    "vc_raw_overlap": 445
+  }
+}
